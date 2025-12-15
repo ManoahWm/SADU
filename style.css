@@ -1,0 +1,66 @@
+.fundo{
+    background: linear-gradient(180deg,#1A1199 0%, #120D57 100%);
+}
+.titulo{
+    margin-top: 190px;
+    color: white;
+    text-align: center;
+    letter-spacing: -12px;
+}
+.card-login{
+    margin-top: 190px;
+    color: white;
+    text-align: center;
+    background-color: #4321D8;
+}
+.login-letra{
+    margin: 8px;
+    font-size: 30px;
+}
+.osinputs{
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    text-align: center;
+    height: 30px;
+    transition: transform 0.2s;
+}
+.espacoinput{
+    margin: 25px;
+}
+.osinputs:hover{
+    transform: translateY(-8px);
+    background-color: #fff4c7 ;
+}
+.botaoentrar{
+    background-color: #2C249D;
+    color: white;
+    height: 35px;
+    width: 120px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+.botaoentrar:hover{
+     background-color: #443bc3;
+     transform: translateY(-8px);
+}
+.esqueceu{
+    margin: 10px;
+    font-size: 10px;
+    text-align: right;
+}
+.cobrirfundo{
+    margin: 200px;
+}
+.textoinformar{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+.espacotitulo{
+    margin: 100px;
+
+}
+.card{
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
